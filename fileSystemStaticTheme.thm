@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<alloy>
+
+<view nodetheme="Martha">
+
+<defaultnode/>
+
+<defaultedge/>
+
+<node>
+   <type name="Dir"/>
+   <type name="File"/>
+   <type name="FSobject"/>
+   <type name="Int"/>
+   <type name="root"/>
+   <type name="String"/>
+   <type name="univ"/>
+   <type name="seq/Int"/>
+</node>
+
+<edge visible="no">
+   <relation name="$d"> <type name="FSobject"/> <type name="Dir"/> </relation>
+</edge>
+
+</view>
+
+</alloy>
